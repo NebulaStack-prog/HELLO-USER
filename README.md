@@ -18,8 +18,6 @@ Explore our main activities, projects and development history.
 
 * 🔬 **[Explore](https://github.com/NebulaStack-prog/NebulaStack-Explore)**: Research materials, analytical publications, and explorations of various technologies and scientific fields.
 
-* 🧠 **[Olymp](https://github.com/NebulaStack-prog/NebulaStack-Olymp)**: Study materials and notes related to the Unified State Exam (EGE) and academic olympiad problems.
-
 ## 📄 Our core projects
 
 * **[NESTIMS Launcher](https://github.com/NebulaStack-prog/NESTIMS-Launcher) (NS-023)**: A personal smart launcher for products within the NESTIMS ecosystem.
@@ -37,6 +35,8 @@ Explore our main activities, projects and development history.
 * **[Droso Path](https://github.com/NebulaStack-prog/Droso-Path) (NS-024)**: Machine learning using fruit fly behavior.
 
 ## 📄 Explore other NESTIMS directions
+
+* 🧠 **[Olymp](https://github.com/NebulaStack-prog/NebulaStack-Olymp)**: Study materials and notes related to the Unified State Exam (EGE) and academic olympiad problems.
 
 * 🤖 **[Robotech](https://github.com/NebulaStack-prog/NebulaStack-Robotech)**: Engineering projects and technical experiments in robotics, electronics, aviation, and automated systems.
 
