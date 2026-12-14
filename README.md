@@ -22,13 +22,9 @@ Explore our main activities, projects and development history.
 
 * **[NESTIMS Launcher](https://github.com/NebulaStack-prog/NESTIMS-Launcher) (NS-023)**: A personal smart launcher for products within the NESTIMS ecosystem.
 
-* **[NebulaStack Launcher](https://github.com/NebulaStack-prog/NebulaStack-Launcher) (NS-019)**: A personal launcher for products within the NESTIMS ecosystem.
-
-* **[Voice Assistant](https://github.com/NebulaStack-prog/Voice-Assistant) (NS-017)**: AI-powered assistant for writing and improving messages.
+* **[Voice Assistant 2](https://github.com/NebulaStack-prog/Voice-Assistant-2) (NS-027)**: AI-powered assistant for ...
 
 * **[Racing Line](https://github.com/NebulaStack-prog/Racing-Line)** **(NS_026)**: From a racing-inspired song to a racing game – the music started it all, and the game brings it to life. 
-
-* **[Relovio](https://github.com/NebulaStack-prog/Relovio)** **(NS-020)**: A full-stack web application designed to digitize and organize your moving process.
 
 * **[The One](https://github.com/NebulaStack-prog/The-One)** **(NS-021)**: A psychological horror visual novel where your only weapon is Python.
 
